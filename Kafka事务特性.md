@@ -46,4 +46,5 @@
         消费组协调者会把offset存储在__consumer-offsets Topic中。协调者会根据请求的PID和epoch验证生产者是否允许
         发起这个请求。 消费  offset只有当事务提交后才对外可见
       5.提交或回滚事务
+        用户通过调用commitTransaction或abortTranssaction方法提交或回滚事务
               
